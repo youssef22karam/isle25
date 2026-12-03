@@ -1,0 +1,16 @@
+node_modules
+dist
+.debug
+artifacts
+.DS_Store
+src/isle/islands-main.js
+src/isle/islands/gen/geology.js
+src/isle/islands/gen/hydrology.js
+src/isle/marine/Marine.js
+src/isle/marine/SeakelpShaders.js
+src/isle/marine/SeakelpWorld.js
+src/isle/vegetation/FloraGeometry.js
+src/isle/vegetation/IslandFlora.js
+src/isle/world/Terrain.js
+src/isle/world/TerrainData.js
+src/isle/world/boat/Wheelhouse.js
